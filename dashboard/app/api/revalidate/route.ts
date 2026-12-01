@@ -2,7 +2,7 @@ import { revalidatePath, revalidateTag } from "next/cache";
 import { NextResponse } from "next/server";
 import { timingSafeEqual } from "node:crypto";
 
-import { BRVM_DATA_CACHE_TAG } from "@/lib/supabase/client";
+import { BRVM_DATA_CACHE_TAG } from "@/lib/cache-tags";
 
 /**
  * Rafraîchit les données et les pages publiques du dashboard.
