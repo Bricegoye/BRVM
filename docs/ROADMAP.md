@@ -1,0 +1,2 @@
+# Roadmap historique à revalider
+Fiches actions (déclarées terminées), fondamentaux et authentification (septembre 2026 initialement). Docker octobre, Airflow novembre, dbt décembre : intentions historiques, pas des échéances nouvelles. Analytics historiques décembre–janvier; scoring et IA en 2027; prédictif février–mars; cible V2 historique 30 avril 2027. Priorité immédiate : audit, inventaire des écarts, puis validation du prochain lot avec le propriétaire. Ne pas engager toutes les évolutions simultanément.
