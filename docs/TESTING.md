@@ -1,0 +1,2 @@
+# Validation
+Première session : identifier les commandes réelles dans les manifests et workflows; ne pas inventer de scripts. Contrôles attendus : tests Python, parsing sur fixtures, idempotence, fraîcheur, doublons, cohérence des dates et symboles; lint, TypeScript, tests et build dashboard selon scripts disponibles. Pour dbt/Airflow/Docker si présents : tests dbt, validation DAG et build image dans environnement isolé. Ne pas déclencher de collecte ou migration de production pour tester sans autorisation. Rapporter commande, résultat, commit et limites.

@@ -1,0 +1,5 @@
+# Décisions
+2026-07 : collecte quotidienne et analyse BRVM, IA ultérieure. 2026-08 : V1 en production. 2026-09 : architecture Data Engineering enrichie par Docker/Airflow/dbt. 2026-11 : un seul repository, une roadmap, aucune compétition, pas de duplication de production. Protocole de branches et revue proposé et validé dans son principe. Toute nouvelle décision : date, contexte, choix, justification, impact, validation.
+
+2026-12-01 — Production publique. Contexte : l'audit montre que l'URL de production redirige vers `vercel.com/login`. Choix : protection Vercel limitée aux déploiements de prévisualisation. Justification : le dashboard est un projet portfolio qui doit être consultable. Impact : la production est publique, les prévisualisations restent protégées. Validation : Brice.
+2026-12-01 — Ordre des lots. Choix : documentation commune, puis schéma de base versionné, puis tests du collecteur sur pages enregistrées, puis CI de qualité du dashboard, avant toute nouvelle fonctionnalité. Justification : sécuriser le travail à plusieurs agents. Validation : Brice (accord sur le prochain lot proposé dans l'audit).
